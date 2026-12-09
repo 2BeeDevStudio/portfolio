@@ -6,6 +6,10 @@
 
 고객사 요청에 따라 서비스 이름과 도메인, 참가자 정보는 가렸습니다.
 
+같은 고객사의 2차 작업(구글폼을 자체 신청서와 관리자 페이지로 바꾼 작업)은 [rotation-apply-admin](../rotation-apply-admin/README.md)에 정리했습니다.
+
+![전체 흐름](images/flow.png)
+
 ---
 
 ## 기술 스택
@@ -288,6 +292,10 @@ def is_valid_phone(phone: str) -> bool:
 ---
 
 ## 스크린샷
+
+### 알림톡 (실제 문구로 다시 그린 화면)
+
+![알림톡](images/alimtalk.png)
 
 ### 라인업 페이지
 
