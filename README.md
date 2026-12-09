@@ -22,7 +22,7 @@
 | [로테이션 소개팅 예약·운영 자동화](imweb-automation/README.md)<br>아임웹 쇼핑몰 자동화 | 결제 웹훅에서 구글 시트, 카카오 알림톡, 외부 매칭 앱 API 연동까지 사람 손 없이 돌아가게 만들었습니다 | 외주, 서버 셋업부터 혼자<br>2026.04 ~ 운영·유지보수 중 | Python, Flask, AWS EC2, Apps Script |
 | [로테이션 소개팅 참가 신청서·관리자](rotation-apply-admin/README.md)<br>구글폼을 자체 신청서로 | 결제 후 알림톡 링크로 신청하고, 서류와 사진은 S3로 바로 올리고, 운영팀은 관리자 페이지에서 처리합니다. 기존 구글 시트와 함께 돌아갑니다 | 외주, 기획·개발·배포<br>2026.11 ~ 진행 중 | Python, Flask, SQLite, AWS S3, Google Sheets API |
 | [커머스 통합관리 ERP](commerce-erp/README.md)<br>농수산물 유통 ERP | 주문, 출고, 정산, CS, 마진 통합관리와 사방넷 API 연동 | 유지보수, 기능 개선<br>2025.09 ~ 2026.04 | Node.js, Express, React, MySQL |
-| [PriceCart](pricecart/README.md)<br>장보기 계산기 웹앱 | 가격표를 찍으면 합계와 남은 예산을 보여 주고, 장볼 목록과 가계부를 로그인 없이 가족과 같이 봅니다 | 개인 프로젝트, 1인 기획·개발<br>2026.07 ~ 운영 중 | React, TypeScript, Vercel, Google Vision, Redis |
+| [그걸왜사](pricecart/README.md)<br>장보기 계산기 웹앱 | 가격표를 찍으면 합계와 남은 예산을 보여 주고, 장볼 목록과 가계부를 로그인 없이 가족과 같이 봅니다 | 개인 프로젝트, 1인 기획·개발<br>2026.07 ~ 운영 중 | React, TypeScript, Vercel, Google Vision, Claude API, Redis |
 | 베이커리 카페 브랜드 웹사이트 | 대한민국 제과명장 베이커리의 웹사이트를 IA 설계, 디자인 목업, 아임웹 구현 순서로 만들고 있습니다 | 외주, 기획·제작<br>2026.10 ~ 진행 중 | 아임웹, 생성형 AI |
 
 ---
@@ -60,7 +60,7 @@
 - 출고율이 현장 체감과 맞지 않던 원인을 업무 기준(D-2)에서 찾아 계산 기준을 바로잡았습니다.
 - 필터를 건 상태에서 전체 선택하면 보이지 않는 데이터까지 바뀌는 버그처럼, 데이터가 잘못 바뀔 수 있는 부분부터 먼저 막았습니다.
 
-### [PriceCart](pricecart/README.md)
+### [그걸왜사](pricecart/README.md)
 
 장 보면서 쓰려고 만든 합계 계산기로 시작해, 지금은 가족이 같이 쓰는 장볼 목록과 가계부까지 하는 개인 프로젝트입니다.
 
